@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sevki</h1>
+<h1 align="center">Hi 👋, I'm Emrah Sevki</h1>
 <h3 align="center">A passionate mobile developer from Belgium</h3>
 
 - 🌱 I’m currently working as Full-Stack Developer with **Spring Boot with Kotlin/Java and Angular** 
@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Android, Flutter, Angular, Firebase, iOS**
 
-- 📫 How to reach me **sevki.ctnr@gmail.com**
+- 📫 How to reach me **emrahs.ctnr@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
